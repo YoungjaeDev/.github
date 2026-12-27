@@ -1,0 +1,33 @@
+name: 작업 등록
+description: 구현, 조사, 문서 작업이나 결정할 사항
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 목적
+      description: 이 작업으로 얻는 결과 한 줄
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 현황
+      description: 확인한 사실과 수치. 확인하지 못한 내용은 "미확인" 표기
+  - type: textarea
+    id: scope
+    attributes:
+      label: 할 일
+      description: 한 줄에 한 가지. 결정이 먼저 필요하면 선택지와 판단 기준
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      description: 결과를 보고 예, 아니오로 답할 수 있는 조건
+      placeholder: "- [ ] 저장 직후 목록 맨 위에 새 항목 표시"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 참고
+      description: 기한, 제약, 관련 링크

@@ -1,0 +1,36 @@
+name: 버그 신고
+description: 기대와 다르게 동작하는 문제
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 문제
+      description: 실제 동작, 기대한 동작, 영향받는 범위
+      placeholder: |
+        - 실제: 저장을 눌러도 목록에 반영되지 않음
+        - 기대: 저장 직후 목록 맨 위에 표시
+        - 영향: 모든 사용자, 우회 방법 없음
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 재현 방법
+      description: 처음부터 따라 할 수 있는 순서. 재현되지 않으면 발생 시각과 빈도
+      placeholder: |
+        1. 새 항목 작성
+        2. 저장 클릭
+        3. 목록으로 이동
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 환경
+      description: 버전이나 커밋, 운영체제, 브라우저나 장비
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 로그와 화면
+      description: 오류 메시지 전문이나 캡처. 비밀번호, 토큰, 개인정보는 삭제 후 첨부
