@@ -1,23 +1,27 @@
-<!-- 한 줄에 한 가지, 명사형으로 작성. 해당 없는 항목은 삭제 -->
+<!-- Write the summary in Korean so a reader can decide on the merge from it alone. One point per line. Delete items that do not apply. -->
 
 Closes #
 
-## 목적
+## 요약
 
-<!-- 이 변경이 필요한 이유 한 줄 -->
+- **목적:** 
+- **달라지는 점:** 
+- **확인 결과:** 
+- **남은 사항:** <!-- Risks, unverified points, open decisions, work after the merge -->
 
-## 변경 내용
+<!-- Below, add only what the summary leaves out. Use the team's language where teammates read it, otherwise English. -->
+
+<details>
+<summary>Details (English)</summary>
+
+### Changes
+
+- 
+
+### Verification
+
+<!-- Commands run and their results. Give the reason for any check that was not run. -->
 
 - 
 
-## 확인 결과
-
-<!-- 실행한 검사와 결과. 실행하지 못한 검사는 이유 표기 -->
-
-- 
-
-## 남은 사항
-
-<!-- 미확인 내용, 위험, 병합 후 할 일 -->
-
-- 
+</details>

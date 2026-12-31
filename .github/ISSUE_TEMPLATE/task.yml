@@ -9,15 +9,10 @@ body:
     validations:
       required: true
   - type: textarea
-    id: context
+    id: decision
     attributes:
-      label: 현황
-      description: 확인한 사실과 수치. 확인하지 못한 내용은 "미확인" 표기
-  - type: textarea
-    id: scope
-    attributes:
-      label: 할 일
-      description: 한 줄에 한 가지. 결정이 먼저 필요하면 선택지와 판단 기준
+      label: 결정할 것과 위험
+      description: 선택지와 추천안, 위험, 미확인 내용, 기한. 없으면 비움
   - type: textarea
     id: done
     attributes:
@@ -27,7 +22,7 @@ body:
     validations:
       required: true
   - type: textarea
-    id: notes
+    id: details
     attributes:
-      label: 참고
-      description: 기한, 제약, 관련 링크
+      label: Details (English)
+      description: 현황과 수치, 할 일, 코드 위치, 제약, 관련 링크. 위에 쓴 내용의 번역은 제외. 팀원이 함께 읽으면 팀의 언어로, 아니면 영어로 작성

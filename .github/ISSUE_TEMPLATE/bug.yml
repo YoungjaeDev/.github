@@ -25,12 +25,7 @@ body:
     validations:
       required: true
   - type: textarea
-    id: environment
+    id: details
     attributes:
-      label: 환경
-      description: 버전이나 커밋, 운영체제, 브라우저나 장비
-  - type: textarea
-    id: evidence
-    attributes:
-      label: 로그와 화면
-      description: 오류 메시지 전문이나 캡처. 비밀번호, 토큰, 개인정보는 삭제 후 첨부
+      label: Details (English)
+      description: 버전이나 커밋, 운영체제, 브라우저나 장비, 오류 메시지 전문이나 캡처, 의심되는 코드 위치. 비밀번호, 토큰, 개인정보는 삭제 후 첨부. 위에 쓴 내용의 번역은 제외. 팀원이 함께 읽으면 팀의 언어로, 아니면 영어로 작성
