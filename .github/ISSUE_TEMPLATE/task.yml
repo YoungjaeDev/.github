@@ -25,4 +25,4 @@ body:
     id: details
     attributes:
       label: Details (English)
-      description: 현황과 수치, 할 일, 코드 위치, 제약, 관련 링크. 위에 쓴 내용의 번역은 제외. 팀원이 함께 읽는 저장소는 팀의 언어로 작성
+      description: 현황과 수치, 할 일, 코드 위치, 제약, 관련 링크. 위에 쓴 내용의 번역은 제외. 팀원이 함께 읽으면 팀의 언어로, 아니면 영어로 작성

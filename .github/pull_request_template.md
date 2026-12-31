@@ -9,7 +9,7 @@ Closes #
 - **확인 결과:** 
 - **남은 사항:** <!-- Risks, unverified points, open decisions, work after the merge -->
 
-<!-- Below, add only what the summary leaves out, in English. Where teammates read it, use their language. -->
+<!-- Below, add only what the summary leaves out. Use the team's language where teammates read it, otherwise English. -->
 
 <details>
 <summary>Details (English)</summary>
